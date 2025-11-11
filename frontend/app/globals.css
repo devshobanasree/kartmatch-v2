@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+.custom-marker {
+  @apply [transition:all_200ms_ease-in-out];
+}
+
+.custom-html-content {
+  @apply w-[25px] h-[25px] [transition:all_200ms_ease-in-out] border-[1px]  border-[#ffa700] rounded-[4px] bg-[#0057e7];
+}
+
+.custom-html-content.selected {
+  @apply bg-[#22ccff];
+}
+
+.visualization-marker {
+  @apply w-[8px] h-[8px] bg-[#ffa700] rounded-[50%] border-[1px] border-[#0057e7];
+}
